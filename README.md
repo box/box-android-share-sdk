@@ -2,10 +2,6 @@ Box Android Share SDK
 ==============
 This SDK enables the ability to easily manage shared links and collaborators on Box.
 
-Post-Quantum TLS
---------------
-This SDK won't be updated for post-quantum key exchange. Box servers support the hybrid `X25519MLKEM768` key exchange group, but Android's built-in TLS provider doesn't offer it, so connections from this SDK fall back to classical key exchange and keep working. If your app needs `X25519MLKEM768`, install a [Conscrypt](https://github.com/google/conscrypt) release that prefers `X25519MLKEM768` as your app's top security provider, or set the TLS named groups yourself.
-
 ####Shared Links
 <img src="https://cloud.box.com/shared/static/cvdtf4475mf39r47s066de79ukpwlwwv.png" width="200"/>
 <img src="https://cloud.box.com/shared/static/gqi9a9xzucjd9u9vkmf1zzwulbvnlbki.png" width="200"/>
@@ -64,6 +60,10 @@ This activity allows you to manage user access and permissions to a specific Fol
 Sample App
 --------------
 A sample app can be found in the [box-share-sample](../../tree/master/box-share-sample) folder.
+
+Post-Quantum TLS
+--------------
+This SDK won't be updated for post-quantum key exchange. Box servers support the hybrid `X25519MLKEM768` key exchange group, but Android's built-in TLS provider doesn't offer it, so connections from this SDK fall back to classical key exchange and keep working. If your app needs `X25519MLKEM768`, install a [Conscrypt](https://github.com/google/conscrypt) release that prefers `X25519MLKEM768` as your app's top security provider, or set the TLS named groups yourself.
 
 Copyright and License
 ---------------------
